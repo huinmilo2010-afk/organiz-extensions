@@ -1,0 +1,24 @@
+{
+  "id": "org.organiz.timeline",
+  "name": "Timeline",
+  "version": "0.1.0",
+  "description": "Frise chronologique et préférences persistantes pour le calendrier Organiz.",
+  "publisher": "Organiz",
+  "compatibility": {
+    "status": "proposed",
+    "organiz": ">=0.1.0",
+    "extensionApi": "org.organiz.timeline.v1",
+    "runtime": "host-controlled"
+  },
+  "permissions": [
+    "workspace.calendar.read",
+    "project.read",
+    "task.read",
+    "project.dates.write",
+    "extension.settings.read",
+    "extension.settings.write"
+  ],
+  "entrypoint": "./src/timeline.js",
+  "stylesheet": "./src/timeline.css",
+  "settings": { "scope": "user", "schemaVersion": 1 }
+}

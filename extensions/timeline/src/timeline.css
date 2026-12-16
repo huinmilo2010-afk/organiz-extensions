@@ -1,0 +1,5 @@
+.organiz-timeline-extension { color: #17191e; font: inherit; }
+.organiz-timeline-extension h2 { margin: 0 0 12px; font-size: 15px; font-weight: 600; }
+.organiz-timeline-extension__rows { display: grid; gap: 6px; }
+.organiz-timeline-extension__row { border: 1px solid #e7e8ec; border-radius: 8px; background: #fff; padding: 9px 11px; text-align: left; font-size: 12px; cursor: pointer; }
+.organiz-timeline-extension__row:hover { background: #f8f9fb; }
