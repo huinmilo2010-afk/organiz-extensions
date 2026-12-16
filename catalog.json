@@ -3,7 +3,7 @@
   "extensions": [
     {
       "id": "org.organiz.diagrams",
-      "manifest": "organiz-extensions/extensions/diagrams/manifest.json"
+      "manifest": "extensions/diagrams/manifest.json"
     }
   ]
 }
