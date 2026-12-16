@@ -3,38 +3,14 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="color-scheme" content="light" />
-    <title>Organiz · Diagrams preview</title>
+    <title>Diagrams — Organiz</title>
     <link rel="stylesheet" href="./src/diagrams.css" />
-    <style>
-      body { margin: 0; padding: 28px; background: #f7f8fa; color: #17191e; font: 14px/1.45 Inter, ui-sans-serif, system-ui, sans-serif; }
-      main { max-width: 1120px; margin: 0 auto; }
-      .preview-note { margin: 0 0 14px; color: #737985; font-size: 12px; }
-      @media (max-width: 600px) { body { padding: 12px; } }
-    </style>
   </head>
   <body>
-    <main>
-      <p class="preview-note">Aperçu autonome — les déplacements restent dans cette page et ne sont pas enregistrés.</p>
-      <div id="diagrams"></div>
-    </main>
+    <main id="diagrams"></main>
     <script type="module">
       import { mountDiagrams } from "./src/diagrams.js";
-
-      const projects = [
-        { id: "design", name: "Créer l’interface", description: "Parcours et composants de l’application", status: "active", progress: 72, color: "#4F46E5", dueDate: "2026-07-12", members: ["Milo", "Lina"] },
-        { id: "site", name: "Développer le site", description: "Intégration et mise en production", status: "planning", progress: 28, color: "#0F766E", dueDate: "2026-08-03", members: ["Noah"] },
-        { id: "launch", name: "Préparer le lancement", description: "Communication, support et lancement", status: "planning", progress: 12, color: "#B45309", dueDate: "2026-09-10", members: ["Milo", "Lina", "Noah"] },
-        { id: "research", name: "Recherche utilisateur", description: "Entretiens et synthèse des retours", status: "done", progress: 100, color: "#2563EB", members: ["Lina"] },
-      ];
-      const relations = [
-        { id: "r1", sourceProjectId: "research", targetProjectId: "design", label: "alimente" },
-        { id: "r2", sourceProjectId: "design", targetProjectId: "site", label: "précède" },
-        { id: "r3", sourceProjectId: "site", targetProjectId: "launch", label: "prépare" },
-      ];
-
-      const diagrams = mountDiagrams(document.querySelector("#diagrams"), { projects, relations });
-      window.addEventListener("pagehide", () => diagrams.destroy(), { once: true });
+      mountDiagrams(document.querySelector("#diagrams"));
     </script>
   </body>
 </html>

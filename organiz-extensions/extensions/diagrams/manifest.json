@@ -1,15 +1,25 @@
 {
   "id": "org.organiz.diagrams",
   "name": "Diagrams",
-  "version": "0.1.0",
-  "description": "Visualise les projets d’un espace de travail et leurs relations.",
+  "version": "1.0.0",
+  "description": "Statistiques réelles sur l’activité, les projets et les tâches d’un espace Organiz.",
   "publisher": "Organiz",
   "compatibility": {
     "status": "proposed",
-    "organiz": "unknown",
-    "extensionApi": null
+    "organiz": ">=0.1.0",
+    "extensionApi": "org.organiz.analytics.v1",
+    "runtime": "host-controlled"
   },
-  "permissions": [],
+  "permissions": [
+    "workspace.analytics.read",
+    "project.analytics.read",
+    "extension.settings.read",
+    "extension.settings.write"
+  ],
   "entrypoint": "./src/diagrams.js",
-  "stylesheet": "./src/diagrams.css"
+  "stylesheet": "./src/diagrams.css",
+  "settings": {
+    "scope": "user",
+    "schemaVersion": 1
+  }
 }
