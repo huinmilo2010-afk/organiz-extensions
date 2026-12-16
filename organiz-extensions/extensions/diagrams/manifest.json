@@ -1,0 +1,15 @@
+{
+  "id": "org.organiz.diagrams",
+  "name": "Diagrams",
+  "version": "0.1.0",
+  "description": "Visualise les projets d’un espace de travail et leurs relations.",
+  "publisher": "Organiz",
+  "compatibility": {
+    "status": "proposed",
+    "organiz": "unknown",
+    "extensionApi": null
+  },
+  "permissions": [],
+  "entrypoint": "./src/diagrams.js",
+  "stylesheet": "./src/diagrams.css"
+}
