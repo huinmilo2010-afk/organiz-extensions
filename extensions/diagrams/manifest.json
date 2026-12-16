@@ -5,7 +5,7 @@
   "description": "Statistiques réelles sur l’activité, les projets et les tâches d’un espace Organiz.",
   "publisher": "Organiz",
   "compatibility": {
-    "status": "proposed",
+    "status": "compatible",
     "organiz": ">=0.1.0",
     "extensionApi": "org.organiz.analytics.v1",
     "runtime": "host-controlled"
