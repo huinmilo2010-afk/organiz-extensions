@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "extensions": [
+    {
+      "id": "org.organiz.diagrams",
+      "manifest": "organiz-extensions/extensions/diagrams/manifest.json"
+    }
+  ]
+}
