@@ -1,13 +1,7 @@
 {
   "schemaVersion": 1,
   "extensions": [
-    {
-      "id": "org.organiz.diagrams",
-      "manifest": "extensions/diagrams/manifest.json"
-    },
-    {
-      "id": "org.organiz.timeline",
-      "manifest": "extensions/timeline/manifest.json"
-    }
+    { "id": "org.organiz.diagrams", "manifest": "extensions/diagrams/manifest.json" },
+    { "id": "org.organiz.timeline", "manifest": "extensions/timeline/manifest.json" }
   ]
 }
