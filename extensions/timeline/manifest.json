@@ -5,7 +5,7 @@
   "description": "Frise chronologique et préférences persistantes pour le calendrier Organiz.",
   "publisher": "Organiz",
   "compatibility": {
-    "status": "proposed",
+    "status": "compatible",
     "organiz": ">=0.1.0",
     "extensionApi": "org.organiz.timeline.v1",
     "runtime": "host-controlled"
@@ -20,5 +20,8 @@
   ],
   "entrypoint": "./src/timeline.js",
   "stylesheet": "./src/timeline.css",
-  "settings": { "scope": "user", "schemaVersion": 1 }
+  "settings": {
+    "scope": "user",
+    "schemaVersion": 1
+  }
 }
